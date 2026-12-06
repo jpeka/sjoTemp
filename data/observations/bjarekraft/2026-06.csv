@@ -1,0 +1,6 @@
+station_id,timestamp,parameter,depth_m,value,unit
+bjarekraft:vastersjon-hjarnarp,2026-06-11T22:35:00Z,water_temp,,2.7,degC
+bjarekraft:klitterhus-angelholm,2026-06-12T00:01:00Z,water_temp,,1.6,degC
+bjarekraft:morgonbryggan-i-torekov,2026-06-12T00:12:00Z,water_temp,,4.8,degC
+bjarekraft:sven-jons-udde-angelholm,2026-06-12T00:32:00Z,water_temp,,4.4,degC
+bjarekraft:hamnen-i-magnarp,2026-06-12T00:51:00Z,water_temp,,4.2,degC
