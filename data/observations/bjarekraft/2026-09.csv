@@ -1,0 +1,7 @@
+station_id,timestamp,parameter,depth_m,value,unit
+bjarekraft:hamnen-i-magnarp,2026-09-12T00:51:00Z,water_temp,,4.8,degC
+bjarekraft:klitterhus-angelholm,2026-09-12T01:02:00Z,water_temp,,-2.1,degC
+bjarekraft:bryggan-i-mellbystrand,2026-09-12T01:24:00Z,water_temp,,5.2,degC
+bjarekraft:hamnen-i-vejbystrand,2026-09-12T01:26:00Z,water_temp,,4.9,degC
+bjarekraft:morgonbryggan-i-torekov,2026-09-12T01:27:00Z,water_temp,,5.3,degC
+bjarekraft:sven-jons-udde-angelholm,2026-09-12T01:32:00Z,water_temp,,5.4,degC
