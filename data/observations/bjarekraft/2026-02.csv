@@ -1,0 +1,4 @@
+station_id,timestamp,parameter,depth_m,value,unit
+bjarekraft:klitterhus-angelholm,2026-02-01T00:03:00Z,water_temp,,5.4,degC
+bjarekraft:sven-jons-udde-angelholm,2026-02-01T00:34:00Z,water_temp,,5.3,degC
+bjarekraft:hamnen-i-magnarp,2026-02-01T00:53:00Z,water_temp,,4.9,degC
